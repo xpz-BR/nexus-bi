@@ -1,0 +1,61 @@
+# =====================================================================
+# NEXUS — root .gitignore
+# Keeps generated artifacts, environments and secrets out of Git.
+# =====================================================================
+
+# --- Python ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# Environment files & secrets (keep the committed examples)
+.env
+.env.*
+!.env.example
+
+# Test, lint, type-check and coverage caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Packaging / build output
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Node / frontend ---------------------------------------------------
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# --- Logs --------------------------------------------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Editor / OS -------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
