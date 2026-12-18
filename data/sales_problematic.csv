@@ -1,0 +1,156 @@
+order_id,order_date,customer_id,customer_segment,region,channel,product_id,product_name,category,quantity,unit_price,discount_pct
+ORD-100001,2025-01-01,CUST-0003,Mid-Market,North America,Retail Partners,AUD-05,Soundbar Mini,Audio,2,319.00,14
+ORD-100002,2025-01-01,CUST-0394,SMB,Asia-Pacific,Online Store,DSP-01,Meridian 27 Monitor,Displays,1,399.00,3
+ORD-100002,2025-13-04,CUST-0394,SMB,Asia-Pacific,Online Store,DSP-04,Portable 15 Monitor,Displays,1,279.00,14
+ORD-100002,2025-01-01,CUST-0394,SMB,Asia-Pacific,Online Store,HOF-03,Desk Lamp Arc,Home-office,1,89.00,14
+ORD-100003,2025-01-01,CUST-0032,Consumer,North America,Online Store,DSP-03,,Displays,2,899.00,3
+ORD-100004,2025-01-01,CUST-0499,Enterprise,Latin America,Direct Sales,ACC-05,Travel Charger 65W,Accessories,1,39.00,27
+ORD-100004,2025-01-01,CUST-0499,Enterprise,Latin America,Direct Sales,SW-02,Vault Backup Annual,Software,-2,99.00,16
+ORD-100005,2025-01-02,CUST-0079,Consumer,North America,Online Store,ACC-04,Laptop Stand Air,Accessories,1,49.00,4
+ORD-100006,2025-01-02,CUST-0125,Mid-Market,Europe,Direct Sales,ACC-01,Mechanical Keyboard K2,Accessories,3,129.00,22
+ORD-100006,2025-01-02,CUST-0125,Mid-Market,Europe,Direct Sales,ACC-03,USB-C Dock Pro,Accessories,two,219.00,15
+ORD-100007,2025-01-02,CUST-0277,SMB,Asia-Pacific,Retail Partners,DSP-04,Portable 15 Monitor,Displays,2,279.00,6
+ORD-100008,2025-01-03,CUST-0155,Consumer,North America,Marketplace,ACC-04,Laptop Stand Air,Accessories,1,-49.00,3
+ORD-100008,2025-01-03,CUST-0155,Consumer,North America,Marketplace,AUD-03,Reference Earbuds Pro,Audio,3,179.00,5
+ORD-100009,2025-01-03,CUST-0160,SMB,Asia-Pacific,Online Store,ACC-04,Laptop Stand Air,Accessories,1,49.00,1
+ORD-100010,2025-01-03,CUST-0002,Consumer,Europe,Online Store,ACC-01,Mechanical Keyboard K2,Accessories,1,129.00,9
+ORD-100011,04/15/2025,CUST-0079,Consumer,North America,Online Store,ACC-01,Mechanical Keyboard K2,Accessories,2,129.00,4
+ORD-100011,2025-01-04,CUST-0079,Consumer,North America,Online Store,ACC-04,Laptop Stand Air,Accessories,1,49.00,7
+ORD-100012,2025-01-04,CUST-0115,Consumer,North America,Online Store,AUD-02,Compact Bluetooth Speaker,Audio,1,79.00,4
+ORD-100013,2025-01-04,CUST-0335,SMB,,Retail Partners,ACC-02,Ergonomic Mouse M4,Accessories,2,69.00,15
+ORD-100013,2025-01-04,CUST-0335,SMB,Latin America,Retail Partners,AUD-01,Studio Wireless Headphones,  AUDIO ,5,249.00,9
+ORD-100014,2025-01-05,CUST-0013,Mid-Market,Europe,Direct Sales,SW-02,Vault Backup Annual,software,1,99.00,7
+ORD-100015,2025-01-05,CUST-0099,Mid-Market,Europe,Retail Partners,AUD-05,Soundbar Mini,Audio,1,N/A,19
+ORD-100016,2025-01-05,CUST-0405,Enterprise,North America,Direct Sales,AUD-03,Reference Earbuds Pro,Audio,0,179.00,21
+ORD-100017,2025-01-06,CUST-0237,Consumer,North America,Marketplace,CMP-02,SLATE 16 CREATOR,Computers,1,2199.00,2
+ORD-100017,2025-01-06,CUST-0237,Consumer,North America,Marketplace,CMP-02,SLATE 16 CREATOR,Computers,1,2199.00,2
+ORD-100017,2025-01-06,CUST-0237,Consumer,North America,Marketplace,HOF-03,Desk Lamp Arc,Home-office,1,89.00,1
+ORD-100018,2025-01-06,CUST-0027,Consumer,North America,Retail Partners,CMP-03,Ridge Mini Desktop,Computers,1,749.00,7
+ORD-100019,2025-01-06,CUST-0052,SMB,North America,Online Store,AUD-02,Compact Bluetooth Speaker,Audio,3,0,6
+ORD-100019,2025-01-06,CUST-0052,SMB,North America,Online Store,CMP-02,Slate 16 Creator,Computers,3,2199.00,14
+ORD-100019,2025-02-30,CUST-0052,SMB,North America,Online Store,HOF-03,Desk Lamp Arc,Home Office,2,89.00,12
+ORD-100020,2025-01-06,CUST-0044,Mid-Market,North America,Online Store,ACC-01,Mechanical Keyboard K2,Accessories,1,129.00,12
+ORD-100020,2025-01-06,CUST-0044,Mid-Market,North America,Online Store,DSP-01,Meridian 27 Monitor,Displays,1,399.00,19
+ORD-100021,2025-01-06,CUST-0467,Consumer,North America,Marketplace,ACC-04,Laptop Stand Air,Accessories,2,49.00,1
+ORD-100022,2025-01-06,CUST-0003,Mid-Market,North America,Direct Sales,CMP-01,Slate 14 Laptop,Computers,1,,17
+ORD-100023,2025-01-07,CUST-0155,Consumer,North America,Retail Partners,SW-02,Vault Backup Annual,Software,3,99.00,ten
+ORD-100024,2025-01-07,CUST-0219,Mid-Market,North America,Direct Sales,CMP-03,Ridge Mini Desktop,Computers,1,749.00,9
+ORD-100025,2025-01-07,CUST-0220,SMB,North America,Online Store,AUD-01,Studio Wireless Headphones,AUDIO,3,249.00,7
+ORD-100025,2025-01-07,CUST-0220,SMB,North America,Online Store,HOF-05,Monitor Arm Dual,Home Office,4,139.00,15
+ORD-100026,2025-01-08,CUST-0019,SMB,Europe,Retail Partners,AUD-01,Studio Wireless Headphones,Audio,4,249.00,12
+ORD-100026,2025-01-08,CUST-0019,SMB,Europe,Retail Partners,CMP-03,Ridge Mini Desktop,Computers,-1,749.00,3
+ORD-100027,2025-01-08,CUST-0042,SMB,North America,Direct Sales,ACC-02,Ergonomic Mouse M4,Peripherals,4,69.00,21
+ORD-100028,2025-01-08,CUST-0112,Consumer,Asia-Pacific,Online Store,AUD-04,Podcast Microphone,Audio,1,129.00,4
+ORD-100028,2025-01-08,CUST-0112,Consumer,Asia-Pacific,Online Store,AUD-04,Podcast Microphone,Audio,1,129.00,4
+ORD-100029,not-a-date,CUST-0058,SMB,Europe,Online Store,ACC-04,Laptop Stand Air,Accessories,3,49.00,18
+ORD-100029,2025-01-09,CUST-0058,SMB,Europe,Online Store,AUD-04,Podcast Microphone,Audio,2,129.00,120
+ORD-100030,2025-01-10,CUST-0520,SMB,North America,Online Store,ACC-02,Ergonomic Mouse M4,Peripherals,1,69.00,11
+ORD-100030,2025-01-10,CUST-0520,SMB,North America,Online Store,AUD-01,Studio Wireless Headphones,Audio,1,249.00,10
+ORD-100030,2025-01-10,CUST-0520,SMB,North America,Online Store,DSP-04,Portable 15 Monitor,Displays,1.5,279.00,0
+ORD-100031,2025-01-10,,SMB,North America,Online Store,CMP-04,Aurora 2-in-1,Computers,1,1099.00,16
+ORD-100032,2025-01-11,CUST-0493,SMB,North America,Online Store,SW-04,Canvas Design Annual,Software,1,249.00,15
+ORD-100033,2025-01-11,CUST-0301,Enterprise,North America,Direct Sales,ACC-05,Travel Charger 65W,Accessories,2,39.00,27
+ORD-100033,2025-01-11,CUST-0301,Enterprise,North America,Direct Sales,HOF-02,Task Chair Ergo,Home Office,2,449.00,13
+ORD-100034,2025-01-11,CUST-0258,Consumer,North America,Online Store,ACC-03,USB-C Dock Pro,Accessories,2,219.00,2
+ORD-100034,2025-01-11,CUST-0258,Consumer,North America,Online Store,AUD-02,Compact Bluetooth Speaker,Audio,1,79.00,9
+ORD-100035,2025-01-11,CUST-0055,Consumer,Asia-Pacific,Online Store,AUD-05,Soundbar Mini,Audio,2,319.00,1
+ORD-100036,2025-01-11,CUST-0431,Consumer,North America,Online Store,AUD-03,Reference Earbuds Pro,Audio,1,179.00,9
+ORD-100037,2025-00-10,CUST-0003,Mid-Market,North America,Retail Partners,ACC-06,Webcam Studio,Accessories,3,149.00,12
+ORD-100037,2025-01-11,CUST-0003,Mid-Market,North America,Retail Partners,DSP-03,Ultrawide 34 Display,Displays,0,899.00,5
+ORD-100038,2025-01-11,CUST-0091,Mid-Market,North America,Direct Sales,AUD-02,Compact Bluetooth Speaker,Audio,3,150000.00,24
+ORD-100039,2025-01-13,CUST-0402,SMB,North America,Direct Sales,ACC-05,Travel Charger 65W,Accessories,2,--,7
+ORD-100040,2025-01-13,CUST-0221,SMB,North America,Online Store,ACC-02,Ergonomic Mouse M4,Accessories,2,69.00,7
+ORD-100040,2025-01-13,CUST-0221,SMB,North America,Online Store,ACC-02,Ergonomic Mouse M4,Accessories,2,69.00,7
+ORD-100041,2025-01-13,CUST-0369,Mid-Market,Asia-Pacific,Direct Sales,ACC-01,Mechanical Keyboard K2,Accessories,1,129.00,14
+ORD-100041,2025-01-13,CUST-0369,Mid-Market,Asia-Pacific,Direct Sales,DSP-03,Ultrawide 34 Display,,1,899.00,13
+ORD-100041,2025-01-13,CUST-0369,Mid-Market,Asia-Pacific,Direct Sales,HOF-01,Standing Desk Flex,Home Office,1,599.00,18
+ORD-100042,2025-01-13,CUST-0471,Consumer,North America,Marketplace,HOF-03,Desk Lamp Arc,Home-office,1,89.00,0
+ORD-100043,2025-01-13,CUST-0031,Consumer,Europe,Online Store,ACC-01,Mechanical Keyboard K2,Accessories,3,129.00,5
+ORD-100043,2025-01-13,CUST-0031,Consumer,Europe,Online Store,ACC-05,Travel Charger 65W,Accessories,2,39.00,6
+ORD-100044,2025-01-13,CUST-0098,Mid-Market,Europe,Direct Sales,AUD-03,Reference Earbuds Pro,Audio,3,179.00,19
+ORD-100044,2025-01-13,CUST-0098,Mid-Market,Europe,Direct Sales,HOF-03,Desk Lamp Arc,Home Office,6,89.00,16
+ORD-100045,2025-06-31,CUST-0171,Consumer,North America,Marketplace,CMP-01,Slate 14 Laptop,Computers,5,1299.00,8
+ORD-100045,2025-01-13,CUST-0171,Consumer,North America,Marketplace,SW-01,Focus Suite Annual,Software,1,149.00,2
+ORD-100046,2025-01-14,CUST-0239,SMB,North America,Marketplace,DSP-01,Meridian 27 Monitor,Displays,2,399.00,5%
+ORD-100047,2025-01-14,CUST-0325,Mid-Market,Asia-Pacific,Online Store,AUD-03,Reference Earbuds Pro,Audio,-4,179.00,19
+ORD-100048,2025-01-14,CUST-0031,Consumer,Europe,Online Store,ACC-02,Ergonomic Mouse M4,Accessories,5,69.00,-5
+ORD-100048,2025-01-14,CUST-0031,Consumer,Europe,Online Store,AUD-03,Reference Earbuds Pro,Audio,1,179.00,6
+ORD-100049,2025-01-14,CUST-0144,Mid-Market,North America,Retail Partners,DSP-01,Meridian 27 Monitor,Displays,1,399.00,18
+ORD-100050,2025-01-15,CUST-0038,Consumer,Europe,,AUD-04,Podcast Microphone,Audio,2,129.00,5
+ORD-100050,2025-01-15,CUST-0038,Consumer,Europe,Marketplace,SW-01,Focus Suite Annual,Software,2,149.00,8
+ORD-100051,2025-01-15,CUST-0024,Consumer,North America,Marketplace,SW-02,Vault Backup Annual, SOFTWARE,1,99.00,1
+ORD-100052,2025-01-15,CUST-0498,Consumer,Latin America,Online Store,ACC-01,Mechanical Keyboard K2,Accessories,1,129.00,3
+ORD-100052,2025-01-15,CUST-0498,Consumer,Latin America,Online Store,ACC-05,Travel Charger 65W,Accessories,1,39.00,8
+ORD-100052,2025-01-15,CUST-0498,Consumer,Latin America,Online Store,ACC-05,Travel Charger 65W,Accessories,1,39.00,8
+ORD-100052,2025-01-15,CUST-0498,Consumer,Latin America,Online Store,CMP-01,Slate 14 Laptop,Computers,2,1299.00,4
+ORD-100053,2025-01-16,CUST-0272,SMB,Europe,Retail Partners,AUD-05,Soundbar Mini,Audio,1,319.00,1
+ORD-100054,2025-01-16,CUST-0162,Mid-Market,Asia-Pacific,Online Store,CMP-02,Slate 16 Creator,Computers,4,2199.00,19
+ORD-100055,2025-01-16,CUST-0045,Mid-Market,Latin America,Online Store,ACC-03,USB-C Dock Pro,Accessories,1,219.00,14
+ORD-100056,2025-01-16,CUST-0035,SMB,Europe,Direct Sales,ACC-01,Mechanical Keyboard K2,Accessories,1,129.00,18
+ORD-100056,2025-01-16,CUST-0035,SMB,Europe,Direct Sales,ACC-05,Travel Charger 65W,Accessories,3,39.00,10
+ORD-100056,2025-01-16,CUST-0035,SMB,Europe,Direct Sales,AUD-03,Reference Earbuds Pro,Audio,1,179.00,4
+ORD-100057,2025-01-16,CUST-0140,SMB,Asia-Pacific,Direct Sales,HOF-04,Acoustic Panel Set,Home Office,1,119.00,3
+ORD-100058,2025-01-17,CUST-0131,Enterprise,Europe,Direct Sales,ACC-03,USB-C Dock Pro,Accessories,1,219.00,28
+ORD-100058,,CUST-0131,Enterprise,Europe,Direct Sales,ACC-05,Travel Charger 65W,Accessories,1,39.00,26
+ORD-100059,2025-01-17,CUST-0156,Consumer,North America,Online Store,CMP-03,Ridge Mini Desktop,Computers,5,749.00,2
+ORD-100060,2025-01-17,CUST-0129,Consumer,North America,Marketplace,SW-02,Vault Backup Annual,Software,1,99.00,0
+ORD-100061,2025-01-17,CUST-0141,Consumer,Europe,Online Store,CMP-01,Slate 14 Laptop,Computers,3,1299.00,3
+ORD-100061,2025-01-17,CUST-0141,Consumer,Europe,Online Store,DSP-02,Meridian 32 4K,Displays,1,649.00,6
+ORD-100062,2025-01-18,CUST-0363,Consumer,Europe,Online Store,ACC-05,Travel Charger 65W,Accessories,1,39.00,7
+ORD-100062,2025-01-18,CUST-0363,Consumer,Europe,Online Store,AUD-01,Studio Wireless Headphones,Audio,1,249.00,0
+ORD-100062,2025-01-18,CUST-0363,Consumer,Europe,Online Store,DSP-04,Portable 15 Monitor,Displays,2,279.00,1
+ORD-100063,2025-01-18,CUST-0128,Consumer,North America,Online Store,ACC-03,USB-C Dock Pro,Accessories,1,219.00,8
+ORD-100063,2025-01-18,CUST-0128,Consumer,North America,Online Store,SW-01,Focus Suite Annual,Software,4,149.00,5
+ORD-100064,2025-01-18,CUST-0024,Consumer,North America,Marketplace,ACC-01,Mechanical Keyboard K2,Accessories,4,129.00,8
+ORD-100064,2025-01-18,CUST-0024,Consumer,North America,Marketplace,ACC-01,Mechanical Keyboard K2,Accessories,4,129.00,8
+ORD-100064,2025-01-18,CUST-0024,Consumer,North America,Marketplace,AUD-01,Studio Wireless Headphones,Audio,2,249.00,0
+ORD-100064,2025-01-18,CUST-0024,Consumer,North America,Marketplace,AUD-03,Reference Earbuds Pro,Audio,1,179.00,3
+ORD-100065,2025-01-20,CUST-0462,Mid-Market,North America,Online Store,ACC-03,USB-C Dock Pro,Accessories,2,219.00,14
+ORD-100065,2025-01-20,CUST-0462,Mid-Market,North America,Online Store,,Monitor Arm Dual,Home Office,1,139.00,8
+ORD-100066,2025-01-20,CUST-0329,SMB,Asia-Pacific,Marketplace,HOF-01,Standing Desk Flex,Home Office,1,599.00,1
+ORD-100067,2025-01-20,CUST-0097,Consumer,North America,Marketplace,HOF-02,Task Chair Ergo,Home Office,4,449.00,6
+ORD-100068,2025-01-21,CUST-0157,SMB,North America,Online Store,ACC-04,Laptop Stand Air,Accessories,1,49.00,9
+ORD-100069,2025-01-21,CUST-0336,Consumer,North America,Marketplace,AUD-03,Reference Earbuds Pro,Audio,2,179.00,8
+ORD-100070,2025-01-21,CUST-0014,SMB,Europe,Online Store,AUD-02,Compact Bluetooth Speaker,Audio,4,79.00,16
+ORD-100071,2025-01-21,CUST-0066,Mid-Market,Europe,Online Store,AUD-04,Podcast Microphone,Audio,1,129.00,20
+ORD-100072,2025-01-21,CUST-0085,Consumer,North America,Online Store,AUD-02,Compact Bluetooth Speaker,Audio,2,79.00,5
+ORD-100073,2025-01-22,CUST-0087,Consumer,Latin America,Marketplace,ACC-03,USB-C Dock Pro,Accessories,1,219.00,6
+ORD-100073,2025-01-22,CUST-0087,Consumer,Latin America,Marketplace,SW-04,Canvas Design Annual,Software,1,249.00,4
+ORD-100074,2025-01-23,CUST-0013,Mid-Market,Europe,Online Store,CMP-04,Aurora 2-in-1,Computers,3,1099.00,17
+ORD-100075,2025-01-23,CUST-0033,Enterprise,Europe,Direct Sales,ACC-04,Laptop Stand Air,Accessories,1,49.00,20
+ORD-100075,2025-01-23,CUST-0033,Enterprise,Europe,Direct Sales,AUD-04,Podcast Microphone,Audio,1,129.00,23
+ORD-100076,2025-01-24,CUST-0351,Mid-Market,Asia-Pacific,Direct Sales,AUD-03,Reference Earbuds Pro,Audio,1,179.00,17
+ORD-100076,2025-01-24,CUST-0351,Mid-Market,Asia-Pacific,Direct Sales,DSP-01,Meridian 27 Monitor,Displays,1,399.00,19
+ORD-100076,2025-01-24,CUST-0351,Mid-Market,Asia-Pacific,Direct Sales,SW-03,Signal Analytics Annual,Software,5,299.00,18
+ORD-100077,2025-01-24,CUST-0282,Mid-Market,Asia-Pacific,Direct Sales,CMP-02,Slate 16 Creator,Computers,2,2199.00,12
+ORD-100077,2025-01-24,CUST-0282,Mid-Market,Asia-Pacific,Direct Sales,CMP-04,Aurora 2-in-1,Computers,1,1099.00,13
+ORD-100077,2025-01-24,CUST-0282,Mid-Market,Asia-Pacific,Direct Sales,HOF-03,Desk Lamp Arc,Home Office,3,89.00,20
+ORD-100078,2025-01-24,CUST-0241,Consumer,Latin America,Online Store,ACC-01,Mechanical Keyboard K2,Accessories,1,129.00,1
+ORD-100078,2025-01-24,CUST-0241,Consumer,Latin America,Online Store,ACC-06,Webcam Studio,Accessories,3,149.00,8
+ORD-100078,2025-01-24,CUST-0241,Consumer,Latin America,Online Store,DSP-04,Portable 15 Monitor,Displays,2,279.00,2
+ORD-100079,2025-01-24,CUST-0207,SMB,North America,Online Store,ACC-06,Webcam Studio,Accessories,1,149.00,15
+ORD-100079,2025-01-24,CUST-0207,SMB,North America,Online Store,HOF-03,Desk Lamp Arc,Home Office,2,89.00,16
+ORD-100080,2025-01-25,CUST-0505,SMB,Latin America,Retail Partners,ACC-04,Laptop Stand Air,Accessories,1,49.00,7
+ORD-100080,2025-01-25,CUST-0505,SMB,Latin America,Retail Partners,SW-02,Vault Backup Annual,Software,2,99.00,11
+ORD-100081,2025-01-25,CUST-0016,Consumer,North America,Online Store,ACC-04,Laptop Stand Air,Accessories,5,49.00,8
+ORD-100081,2025-01-25,CUST-0016,Consumer,North America,Online Store,ACC-05,Travel Charger 65W,Accessories,5,39.00,7
+ORD-100082,2025-01-25,CUST-0007,Mid-Market,North America,Online Store,HOF-01,Standing Desk Flex,Home Office,2,599.00,11
+ORD-100083,2025-01-26,CUST-0061,SMB,Europe,Online Store,DSP-04,Portable 15 Monitor,Displays,5,279.00,5
+ORD-100084,2025-01-26,CUST-0366,SMB,Asia-Pacific,Retail Partners,DSP-01,Meridian 27 Monitor,Displays,3,399.00,18
+ORD-100085,2025-01-26,CUST-0119,Enterprise,North America,Direct Sales,ACC-05,Travel Charger 65W,Accessories,1,39.00,20
+ORD-100086,2025-01-26,CUST-0002,Consumer,Europe,Marketplace,DSP-01,Meridian 27 Monitor,Displays,1,399.00,0
+ORD-100087,2025-01-27,CUST-0335,SMB,Latin America,Marketplace,ACC-05,Travel Charger 65W,Accessories,1,39.00,4
+ORD-100088,2025-01-27,CUST-0103,Consumer,Asia-Pacific,Online Store,AUD-05,Soundbar Mini,Audio,1,319.00,1
+ORD-100089,2025-01-27,CUST-0171,Consumer,North America,Marketplace,DSP-02,Meridian 32 4K,Displays,1,649.00,0
+ORD-100090,2025-01-27,CUST-0036,SMB,North America,Direct Sales,ACC-05,Travel Charger 65W,Accessories,2,39.00,15
+ORD-100091,2025-01-27,CUST-0177,Consumer,North America,Online Store,ACC-04,Laptop Stand Air,Accessories,2,49.00,4
+ORD-100091,2025-01-27,CUST-0177,Consumer,North America,Online Store,HOF-04,Acoustic Panel Set,Home Office,4,119.00,11
+ORD-100092,2025-01-27,CUST-0005,Consumer,North America,Online Store,CMP-04,Aurora 2-in-1,Computers,1,1099.00,2
+ORD-100093,2025-01-28,CUST-0019,SMB,Europe,Marketplace,ACC-05,Travel Charger 65W,Accessories,2,39.00,13
+ORD-100093,2025-01-28,CUST-0019,SMB,Europe,Marketplace,SW-04,Canvas Design Annual,Software,1,249.00,3
+ORD-100094,2025-01-28,CUST-0051,Enterprise,Europe,Direct Sales,DSP-02,Meridian 32 4K,Displays,1,649.00,15
+ORD-100095,2025-01-28,CUST-0021,Enterprise,Europe,Direct Sales,ACC-05,Travel Charger 65W,Accessories,1,39.00,25
+ORD-100095,2025-01-28,CUST-0021,Enterprise,Europe,Direct Sales,DSP-03,Ultrawide 34 Display,Displays,1,899.00,13
+ORD-100096,2025-01-29,CUST-0027,Consumer,North America,Online Store,ACC-03,USB-C Dock Pro,Accessories,1,219.00,8
+ORD-100096,2025-01-29,CUST-0027,Consumer,North America,Online Store,HOF-03,Desk Lamp Arc,Home Office,1,89.00,1
+ORD-100097,2025-01-29,CUST-0037,SMB,Latin America,Marketplace,ACC-02,Ergonomic Mouse M4,Accessories,1,69.00,4

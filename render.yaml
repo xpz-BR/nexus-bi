@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: nexus-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: NEXUS_CORS_ORIGINS
+        sync: false
+      - key: NEXUS_MAX_UPLOAD_MB
+        value: "5"
+      - key: NEXUS_PREVIEW_ROWS
+        value: "12"
